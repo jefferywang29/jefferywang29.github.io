@@ -19,7 +19,7 @@ authors:
 
   
 links:
-  Journal Link:
+  Link:
     url: https://doi.org/10.1093/isq/sqag107
     target: _blank
   # Preprint:
