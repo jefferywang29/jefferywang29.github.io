@@ -5,7 +5,7 @@ status:         Peer-Reviewed Publications
 selected:       true
 pub_pre:        ""
 pub:            '<span class="badge badge-pill badge-publication badge-success">International Studies Quarterly</span>'
-pub_post:       "70(4), sqag107"
+pub_post:       ""
 pub_date:       '<span class="badge badge-pill badge-publication badge-success">2026</span>'
 pub_last:       ""
 # semantic_scholar_id: 204e3073870fae3d05bcbc2f6a8e263d9b72e776  # use this to retrieve citation count
