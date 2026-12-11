@@ -11,7 +11,7 @@ pub_last:       ""
 # semantic_scholar_id: 204e3073870fae3d05bcbc2f6a8e263d9b72e776  # use this to retrieve citation count
 abstract: >-
   While researchers have shown how anti-trafficking laws and disaster shocks impact human trafficking in origin and destination countries, little attention is given to the intermediary countries through which individuals are trafficked. We develop and test a two-part cost-based explanation of how anti-trafficking laws and disaster shocks impact trafficking networks through intermediary countries. Using inferential network analysis of human trafficking networks mined from the U.S. State Department’s Trafficking in Persons Report, we show that while anti-trafficking laws induce traffickers to diversify their trafficking routes, disaster shocks confound the effect of criminalization by pressuring traffickers to focus their resources on mitigating their impacts.
-cover:          /assets/images/covers/trafficking_networks.png
+cover:          /assets/images/covers/ISQ.jpeg
 authors:
   - Ted Hsuan Yun Chen (GMU)
   - Jeffery Shih-Chieh Wang
